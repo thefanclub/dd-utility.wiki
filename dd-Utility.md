@@ -23,11 +23,13 @@
 <h2>Technical</h2>
 - Written in Bash and a bit of Applescript for dialogs
 
+<h2>Download</h2>
+[DMG File Here](https://github.com/thefanclub/dd-utility/tree/master/DMG) 
 <h2>
 	Installation</h2>
 <ul>
 	<li>
-		Download the <strong>dd&nbsp;Utility</strong> [DMG File Here](https://github.com/thefanclub/dd-utility/tree/master/DMG) .</li>
+		Download the <strong>dd&nbsp;Utility</strong>.</li>
 	<li>
 		Double click on the DMG file to open and drag the&nbsp;<strong>dd Utility</strong> icon to the Applications folder as shown below. &nbsp;</li>
 	<li>
