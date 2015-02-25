@@ -24,7 +24,7 @@
 - Written in Bash and a bit of Applescript for dialogs
 
 <h2>Download</h2>
-[DMG File Here](https://github.com/thefanclub/dd-utility/tree/master/DMG) 
+[Mac OS X](https://github.com/thefanclub/dd-utility/tree/master/DMG) 
 <h2>
 	Installation</h2>
 <ul>
