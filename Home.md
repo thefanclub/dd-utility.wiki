@@ -23,9 +23,10 @@
 <h2>Technical</h2>
 - Written in Bash and a bit of Applescript for dialogs 
 - Source Code
-[Here](https://github.com/thefanclub/dd-utility/tree/master/source)
+[Here](https://github.com/thefanclub/dd-utility/blob/master/source/ddutility-mac.sh)
 
 <h2>Download</h2>
+- 
 [Mac OS X - DMG](https://github.com/thefanclub/dd-utility/tree/master/DMG) 
 <h2>
 	Installation</h2>
