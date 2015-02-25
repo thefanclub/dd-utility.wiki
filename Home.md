@@ -36,7 +36,7 @@
 	<li>
 		Select <strong>Restore</strong></li>
 </ul>
-<p class="rtecenter"><img alt="" src="https://www.thefanclub.co.za/sites/default/files/images/ddUtility-00001.png" /></p>
+<p class="rtecenter"><img alt="" src="https://github.com/thefanclub/dd-utility/master/images/howto/ddUtility-00000.png" /></p>
 <ul>
 	<li>
 		Select the IMG file you would like to restore/write to your memory card or disk. Supported file formats include .img, .zip, .gz and .xz</li>
