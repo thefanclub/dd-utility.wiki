@@ -27,7 +27,7 @@
 	Installation</h2>
 <ul>
 	<li>
-		Download <strong>dd&nbsp;Utility</strong> DMG file.</li>
+		Download the <strong>dd&nbsp;Utility</strong> DMG file.</li>
 	<li>
 		Double click on the DMG file to open and drag the&nbsp;<strong>dd Utility</strong> icon to the Applications folder as shown below. &nbsp;</li>
 	<li>
