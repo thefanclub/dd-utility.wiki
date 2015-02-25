@@ -16,7 +16,13 @@
 	<li>
 		Mac Retina displays supported.</li>
 </ul>
-<p>&nbsp;</p>
+<h2>Requirements</h2>
+- Currently only Mac OSX is supported, Linux support to follow soon.
+- OS X 10.6 or later
+
+<h2>Technical</h2>
+- Written in Bash and a bit of Applescript for dialogs
+
 <h2>
 	Installation</h2>
 <ul>
