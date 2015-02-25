@@ -68,7 +68,6 @@
 	<li>
 		dd Utility uses OS X Keychain authentication and does not have access to your password once entered.&nbsp;</li>
 </ul>
-<p class="rtecenter"><br />
 	![](https://github.com/thefanclub/dd-utility/blob/master/images/ddUtility-00004.png)
 <ul>
 	<li>
