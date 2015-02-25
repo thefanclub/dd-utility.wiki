@@ -22,6 +22,7 @@
 
 <h2>Technical</h2>
 - Written in Bash and a bit of Applescript for dialogs
+[Source Code](https://github.com/thefanclub/dd-utility/tree/master/source)
 
 <h2>Download</h2>
 [Mac OS X](https://github.com/thefanclub/dd-utility/tree/master/DMG) 
