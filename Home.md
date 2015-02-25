@@ -27,13 +27,13 @@
 
 <h2>Download</h2>
 - 
-[Mac OS X - DMG](https://github.com/thefanclub/dd-utility/tree/master/DMG) 
+[Mac OS X - DMG Installer](https://github.com/thefanclub/dd-utility/tree/master/DMG) 
 
 <h2>
 	Installation</h2>
 <ul>
 	<li>
-		Download the <strong>dd&nbsp;Utility</strong>.</li>
+		Download the <strong>dd&nbsp;Utility</strong> DMG file.</li>
 	<li>
 		Double click on the DMG file to open and drag the&nbsp;<strong>dd Utility</strong> icon to the Applications folder as shown below. &nbsp;</li>
 	<li>
