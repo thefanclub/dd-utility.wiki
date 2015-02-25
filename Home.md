@@ -37,6 +37,7 @@
 		Select <strong>Restore</strong></li>
 </ul>
 <p class="rtecenter"><img alt="" src="https://github.com/thefanclub/dd-utility/blob/master/images/howto/ddUtility-00000.png" /></p>
+![](https://github.com/thefanclub/dd-utility/blob/master/images/ddUtility-00000.png)
 <ul>
 	<li>
 		Select the IMG file you would like to restore/write to your memory card or disk. Supported file formats include .img, .zip, .gz and .xz</li>
