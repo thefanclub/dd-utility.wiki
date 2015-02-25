@@ -21,11 +21,12 @@
 - OS X 10.6 or later
 
 <h2>Technical</h2>
-- Written in Bash and a bit of Applescript for dialogs
-[Source Code](https://github.com/thefanclub/dd-utility/tree/master/source)
+- Written in Bash and a bit of Applescript for dialogs 
+
+[Source Code Here](https://github.com/thefanclub/dd-utility/tree/master/source)
 
 <h2>Download</h2>
-[Mac OS X](https://github.com/thefanclub/dd-utility/tree/master/DMG) 
+[Mac OS X - DMG](https://github.com/thefanclub/dd-utility/tree/master/DMG) 
 <h2>
 	Installation</h2>
 <ul>
