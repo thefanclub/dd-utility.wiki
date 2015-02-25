@@ -147,7 +147,6 @@
 	<li>
 		If all went well you should see:</li>
 </ul>
-<p><br />
-	&nbsp;</p>
+<p>	&nbsp;</p>
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/ddUtility-00016.png)
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/ddUtility-00013.png)
