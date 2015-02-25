@@ -27,7 +27,7 @@
 	<li>
 		Select<strong> dd Utility</strong> from your Applications folder to start.</li>
 </ul>
-<p class="rtecenter"><img alt="" src="https://www.thefanclub.co.za/sites/default/files/images/ddUtility-00000.png" /></p>
+		![](https://github.com/thefanclub/dd-utility/master/images/howto/ddUtility-00000.png)
 <h2>
 	Restore or write IMG files to memory card or hard drive</h2>
 <ul>
