@@ -81,7 +81,7 @@
 	<li>
 		The Gear icon in the taskbar will indicate that the process is busy working.&nbsp;</li>
 	<li>
-		The progress will stay at 0% until the process in complete. This is due to a bug that is still to be resolved.</li>
+		The progress will stay at 0% until the process in complete. </li>
 </ul>
 <p>&nbsp;</p>
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/ddUtility-00008.png)
@@ -140,7 +140,7 @@
 	<li>
 		The Gear icon in the taskbar will indicate that the process is busy working.&nbsp;</li>
 	<li>
-		The progress will stay at 0% until the process in complete. This is due to a bug that is still to be resolved.</li>
+		The progress will stay at 0% until the process in complete. </li>
 </ul>
 <p>&nbsp;</p>
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/ddUtility-00008.png)
