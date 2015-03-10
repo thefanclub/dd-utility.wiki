@@ -13,7 +13,7 @@
 	<li>
 		Select<strong> dd Utility</strong> from your Dash or Applications menu to start.</li>
 </ul>
-
+<hr/>
 <h2>
 	Restore or write IMG files to memory card or hard drive</h2>
 <ul>
