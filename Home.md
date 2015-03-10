@@ -1,4 +1,4 @@
-<p><strong>There are several tools available to copy and install IMG files to SD Memory Cards, but I was looking for something that could easily backup and restore disk image files for my Raspberry Pi with Mac OS X. </strong></p>
+<p><strong>There are several tools available to copy and install IMG files to SD Memory Cards, but I was looking for something that could easily backup and restore disk image files for my Raspberry Pi.</strong></p>
 <p>I also wanted a program that could write compressed IMG files directly to the memory card without the need to decompress the image files first. <strong>dd</strong> the command line utility has been my default choice for years, but lacked a GUI that fit my requirements and so I decided to write my own - that is how dd Utility came to be.</p>
 <h2>
 	Features</h2>
@@ -19,8 +19,14 @@
 - Linux and Mac OS X supported.
 
 <h2>Technical</h2>
-- Written in Bash and a bit of Applescript for dialogs 
+- Written in Bash and a bit of Applescript for dialogs for the Mac OS X version 
 - Source Code
-[Mac OS X](https://github.com/thefanclub/dd-utility/blob/master/source/ddutility-mac.sh)
+[Mac OS X](https://github.com/thefanclub/dd-utility/blob/master/source/ddutility-mac.sh) and 
  [Linux](https://github.com/thefanclub/dd-utility/blob/master/source/ddutility.sh)
 
+<h2>Instructions</h2>
+- For 
+[Mac OS X click here]
+
+- For 
+[Ubuntu / Linux click here] 
