@@ -1,6 +1,6 @@
 <h2>Download</h2>
 - 
-[Mac OS X - DMG Installer](https://github.com/thefanclub/dd-utility/tree/master/DMG) 
+[Debian - DEB Installer](https://github.com/thefanclub/dd-utility/tree/master/DEB) 
 
 <h2>
 	Installation</h2>
