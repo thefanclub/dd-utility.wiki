@@ -63,11 +63,11 @@
 	Backup Memory Card to IMG file</h2>
 <ul>
 	<li>
-		Start dd Utility from your Applications Folder.</li>
+		Start dd Utility from the Dash or your Applications menu.</li>
 	<li>
 		Select <strong>Backup</strong></li>
 </ul>
-![](https://github.com/thefanclub/dd-utility/blob/master/images/ubuntu/ddUtility-00001.png)
+![](https://github.com/thefanclub/dd-utility/blob/master/images/ubuntu/ddUtility-0001.png)
 <ul>
 	<li>
 		Make sure your memory card is inserted in your card reader and select it from the next screen. No need to format the card.</li>
