@@ -72,12 +72,12 @@
 	<li>
 		Make sure your memory card is inserted in your card reader and select it from the next screen. No need to format the card.</li>
 </ul>
-![](https://github.com/thefanclub/dd-utility/blob/master/images/ubuntu/ddUtility-00007.png)
+![](https://github.com/thefanclub/dd-utility/blob/master/images/ubuntu/ddUtility-0008.png)
 <ul>
 	<li>
 		Next select the Backup folder location.</li>
 </ul>
-![](https://github.com/thefanclub/dd-utility/blob/master/images/ubuntu/ddUtility-00009.png)
+![](https://github.com/thefanclub/dd-utility/blob/master/images/ubuntu/ddUtility-0009.png)
 <ul>
 	<li>
 		Enter the filename of you backup. You do not need to specify a path or extention for the file.</li>
