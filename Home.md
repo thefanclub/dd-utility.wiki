@@ -21,12 +21,12 @@
 <h2>Technical</h2>
 - Written in Bash and a bit of Applescript for dialogs for the Mac OS X version.
 - Source Code
-[Mac OS X](https://github.com/thefanclub/dd-utility/blob/master/source/ddutility-mac.sh) and 
- [Linux](https://github.com/thefanclub/dd-utility/blob/master/source/ddutility.sh)
+[Ubuntu / Linux](https://github.com/thefanclub/dd-utility/blob/master/source/ddutility.sh) and 
+ [Mac OS X](https://github.com/thefanclub/dd-utility/blob/master/source/ddutility-mac.sh)
 
 <h2>Instructions</h2>
 - For 
+[Ubuntu / Linux](https://github.com/thefanclub/dd-utility/wiki/Instructions-Ubuntu)
+- For 
 [Mac OS X](https://github.com/thefanclub/dd-utility/wiki/Instructions-Mac-OSX)
 
-- For 
-[Ubuntu / Linux](https://github.com/thefanclub/dd-utility/wiki/Instructions-Ubuntu)
