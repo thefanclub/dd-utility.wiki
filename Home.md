@@ -26,7 +26,7 @@
 
 <h2>Instructions</h2>
 - For 
-[Ubuntu / Linux](https://github.com/thefanclub/dd-utility/wiki/Instructions-Ubuntu)
+[Ubuntu / Linux](https://github.com/thefanclub/dd-utility/wiki/Instructions-Ubuntu-Linux)
 - For 
 [Mac OS X](https://github.com/thefanclub/dd-utility/wiki/Instructions-Mac-OSX)
 
