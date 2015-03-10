@@ -6,13 +6,14 @@
 	Installation</h2>
 <ul>
 	<li>
-		Download the <strong>dd&nbsp;Utility</strong> DMG file.</li>
+		Download the <strong>dd&nbsp;Utility</strong> DEB file.</li>
 	<li>
-		Double click on the DMG file to open and drag the&nbsp;<strong>dd Utility</strong> icon to the Applications folder as shown below. &nbsp;</li>
+		Double click on the DEB file to open and install with the Ubuntu Software Center, or from the command line on other Debian based distros with: <code>sudo dpkg -i ddutility.deb</code>
+</li>
 	<li>
-		Select<strong> dd Utility</strong> from your Applications folder to start.</li>
+		Select<strong> dd Utility</strong> from your Dash or Applications menu to start.</li>
 </ul>
-![](https://github.com/thefanclub/dd-utility/blob/master/images/ddUtility-00000.png)
+
 <h2>
 	Restore or write IMG files to memory card or hard drive</h2>
 <ul>
