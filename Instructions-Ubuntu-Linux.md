@@ -1,6 +1,6 @@
 <h2>Download</h2>
 - 
-[dd Utility - DEB Installer](https://github.com/thefanclub/dd-utility/raw/tree/master/DEB) 
+[dd Utility - DEB Installer](https://github.com/thefanclub/dd-utility/tree/master/DEB) 
 
 <h2>
 	Installation</h2>
