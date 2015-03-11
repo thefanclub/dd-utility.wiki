@@ -1,6 +1,6 @@
 <h2>Download</h2>
 - 
-[Debian - DEB Installer](https://github.com/thefanclub/dd-utility/tree/master/DEB) 
+[dd Utility - DEB Installer](https://github.com/thefanclub/dd-utility/raw/tree/master/DEB) 
 
 <h2>
 	Installation</h2>
@@ -18,7 +18,7 @@
 	Restore or write IMG files to memory card or hard drive</h2>
 <ul>
 	<li>
-		Start dd Utility from your Applications Folder.</li>
+		Select<strong> dd Utility</strong> from your Dash or Applications menu to start.</li>
 	<li>
 		Select <strong>Restore</strong></li>
 </ul>
@@ -63,7 +63,7 @@
 	Backup Memory Card to IMG file</h2>
 <ul>
 	<li>
-		Start dd Utility from the Dash or your Applications menu.</li>
+		Select<strong> dd Utility</strong> from your Dash or Applications menu to start.</li>
 	<li>
 		Select <strong>Backup</strong></li>
 </ul>
