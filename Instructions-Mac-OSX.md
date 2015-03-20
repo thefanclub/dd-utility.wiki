@@ -18,7 +18,7 @@
 <ul>
 	<li>
 		Start dd Utility from your Applications Folder.</li>
-<li>NOTE : You can also Drag and Drop a image file on the dd Utility icon to restore.</li> 
+<li>NOTE : You can also Drag and Drop a image file on the dd Utility app icon to restore.</li> 
 	<li>
 		You will be asked to enter your password to start the process. Administrator rights is needed to write the image file to the memory card.</li>
 	<li>
@@ -66,7 +66,7 @@
 <ul>
 	<li>
 		Start dd Utility from your Applications Folder.</li>
-<li>NOTE : You can also Drag and Drop a Disk Volume on the dd Utility icon to backup.</li> 
+<li>NOTE : You can also Drag and Drop a Disk Volume on the dd Utility app icon to backup.</li> 
 
 	<li>
 		You will be asked to enter your password to start the process. Administrator rights is needed to write the image file to the memory card.</li>
