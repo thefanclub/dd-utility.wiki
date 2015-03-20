@@ -19,6 +19,12 @@
 	<li>
 		Start dd Utility from your Applications Folder.</li>
 	<li>
+		You will be asked to enter your password to start the process. You will need administrator rights to write the image file to the memory card.</li>
+	<li>
+		dd Utility uses OS X Keychain authentication and does not have access to your password once entered.&nbsp;</li>
+</ul>
+![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00004.png)
+	<li>
 		Select <strong>Restore</strong></li>
 </ul>
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00001.png)
@@ -39,13 +45,6 @@
 		<strong>NOTE</strong>: All data on the memory card will be overwritten and replaced by the image file data.</li>
 </ul>
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00003.png)
-<ul>
-	<li>
-		You will be asked to enter your password to start the process. You will need administrator rights to write the image file to the memory card.</li>
-	<li>
-		dd Utility uses OS X Keychain authentication and does not have access to your password once entered.&nbsp;</li>
-</ul>
-![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00004.png)
 <ul>
 	<li>
 		Once the process has started, it can take minutes to hours depending on the size of the image files, the speed of the memory card and compression used.</li>
