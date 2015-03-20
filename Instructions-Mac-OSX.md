@@ -51,10 +51,6 @@
 		Once the process has started, it can take minutes to hours depending on the size of the image files, the speed of the memory card and compression used.</li>
 	<li>
 		Be patient and wait for the process to complete.&nbsp;</li>
-	<li>
-		The Gear icon in the taskbar will indicate that the process is busy working.&nbsp;</li>
-	<li>
-		The progress will stay at 0% until the process in complete. </li>
 </ul>
 <p>&nbsp;</p>
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00008.png)
@@ -110,10 +106,6 @@
 		Once the process has started, it can take minutes to hours depending on the size of the image files, the speed of the memory card and compression used.</li>
 	<li>
 		Be patient and wait for the process to complete.&nbsp;</li>
-	<li>
-		The Gear icon in the taskbar will indicate that the process is busy working.&nbsp;</li>
-	<li>
-		The progress will stay at 0% until the process in complete. </li>
 </ul>
 <p>&nbsp;</p>
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00008.png)
