@@ -11,7 +11,7 @@
 		Install and Restore compressed disk image files on the fly. Supported file formats: IMG, Zip, GZip and XZ.</li>
 	<li>
 		Backup and compress disk image files on the fly in ZIP format to significantly reduce the file size of backups.</li>
-<li>Drag and Drop Backup and Restore (OS X only)</li>
+<li>Drag and Drop Backup and Restore. (OS X only)</li>
 	<li>
 		Ideal for flashing IMG files to SD Cards for use with Raspberry Pi, Arduino, &nbsp;BeagleBoard and other ARM boards.</li>
 
