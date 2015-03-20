@@ -19,7 +19,7 @@
 	<li>
 		Start dd Utility from your Applications Folder.</li>
 	<li>
-		You will be asked to enter your password to start the process. You will need administrator rights to write the image file to the memory card.</li>
+		You will be asked to enter your password to start the process. Administrator rights is needed to write the image file to the memory card.</li>
 	<li>
 		dd Utility uses OS X Keychain authentication.&nbsp;</li>
 </ul>
