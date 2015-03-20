@@ -21,6 +21,10 @@
 
 <h2>Technical</h2>
 - Written in Bash and a bit of Applescript for dialogs for the Mac OS X version.
+- OS X version packaged with 
+[Platypus](http://sveinbjorn.org/platypus) 
+- Debian/Ubuntu version packaged with 
+[Debreate](http://debreate.sourceforge.net)
 - Source Code
 [Ubuntu / Linux](https://github.com/thefanclub/dd-utility/blob/master/source/ddutility.sh) and 
  [Mac OS X](https://github.com/thefanclub/dd-utility/blob/master/source/ddutility-mac.sh)
