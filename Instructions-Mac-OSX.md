@@ -66,24 +66,30 @@
 	<li>
 		Start dd Utility from your Applications Folder.</li>
 	<li>
+		You will be asked to enter your password to start the process. Administrator rights is needed to write the image file to the memory card.</li>
+	<li>
+		dd Utility uses OS X Keychain authentication.&nbsp;</li>
+</ul>
+![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00004.png)
+<ul>
+	<li>
 		Select <strong>Backup</strong></li>
 </ul>
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00001.png)
 <ul>
 	<li>
-		Make sure your memory card is inserted in your card reader and select it from the next screen. No need to format the card.</li>
-</ul>
+		Select your memory card from the next screen. No need to format the card.</li>
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00007.png)
-<ul>
-	<li>
-		Next select the Backup folder location.</li>
-</ul>
-![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00009.png)
 <ul>
 	<li>
 		Enter the filename of you backup. You do not need to specify a path or extention for the file.</li>
 </ul>
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00010.png)
+<ul>
+	<li>
+		Next select the Backup folder location.</li>
+</ul>
+![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00009.png)
 <ul>
 	<li>
 		You then have the option to select to compress the backup on the fly. This option will take a bit longer to complete, but the file size will be greatly reduced.</li>
@@ -94,13 +100,6 @@
 		Next confirm the backup settings and click Start.</li>
 </ul>
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00012.png)
-<ul>
-	<li>
-		You will be asked to enter your password to start the process. You will need administrator rights to write the image file to the memory card.</li>
-	<li>
-		dd Utility uses OS X Keychain authentication and does not have access to your password once entered.&nbsp;</li>
-</ul>
-![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00004.png)
 <ul>
 	<li>
 		Once the process has started, it can take minutes to hours depending on the size of the image files, the speed of the memory card and compression used.</li>
