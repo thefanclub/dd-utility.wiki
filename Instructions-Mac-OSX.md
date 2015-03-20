@@ -82,7 +82,7 @@
 		Select your memory card from the next screen. No need to format the card.</li>
 </ul>
 
-![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00007.png)
+![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00017.png)
 
 <ul>
 
@@ -112,7 +112,7 @@
 		Be patient and wait for the process to complete.&nbsp;</li>
 </ul>
 <p>&nbsp;</p>
-![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00008.png)
+![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00018.png)
 <p class="rtecenter">&nbsp;</p>
 <ul>
 	<li>
