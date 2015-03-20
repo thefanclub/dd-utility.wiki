@@ -76,12 +76,16 @@
 		Select <strong>Backup</strong></li>
 </ul>
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00001.png)
+
 <ul>
 	<li>
 		Select your memory card from the next screen. No need to format the card.</li>
-![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00007.png)
 </ul>
+
+![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00007.png)
+
 <ul>
+
 	<li>
 		Enter the filename of you backup. You do not need to specify a path or extention for the file.</li>
 </ul>
