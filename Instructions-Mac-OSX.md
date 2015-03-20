@@ -36,7 +36,7 @@
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00002.png)
 <ul>
 	<li>
-		Make sure your memory card is inserted in your card reader and select it from the next screen. No need to format the card.</li>
+		Select your memory card from the next screen. No need to format the card.</li>
 </ul>
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00007.png)
 <ul>
