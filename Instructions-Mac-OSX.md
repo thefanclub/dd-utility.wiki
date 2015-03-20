@@ -18,6 +18,7 @@
 <ul>
 	<li>
 		Start dd Utility from your Applications Folder.</li>
+<li>NOTE : You can also Drag and Drop a image file on the dd Utility icon to restore.</li> 
 	<li>
 		You will be asked to enter your password to start the process. Administrator rights is needed to write the image file to the memory card.</li>
 	<li>
@@ -65,6 +66,8 @@
 <ul>
 	<li>
 		Start dd Utility from your Applications Folder.</li>
+<li>NOTE : You can also Drag and Drop a Disk Volume on the dd Utility icon to backup.</li> 
+
 	<li>
 		You will be asked to enter your password to start the process. Administrator rights is needed to write the image file to the memory card.</li>
 	<li>
@@ -119,5 +122,4 @@
 		If all went well you should see:</li>
 </ul>
 <p>	&nbsp;</p>
-![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00016.png)
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00013.png)
