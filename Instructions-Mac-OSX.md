@@ -80,6 +80,7 @@
 	<li>
 		Select your memory card from the next screen. No need to format the card.</li>
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00007.png)
+</ul>
 <ul>
 	<li>
 		Enter the filename of you backup. You do not need to specify a path or extention for the file.</li>
