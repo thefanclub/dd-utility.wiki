@@ -21,9 +21,10 @@
 	<li>
 		You will be asked to enter your password to start the process. You will need administrator rights to write the image file to the memory card.</li>
 	<li>
-		dd Utility uses OS X Keychain authentication and does not have access to your password once entered.&nbsp;</li>
+		dd Utility uses OS X Keychain authentication.&nbsp;</li>
 </ul>
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00004.png)
+<ul>
 	<li>
 		Select <strong>Restore</strong></li>
 </ul>
