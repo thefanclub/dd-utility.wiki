@@ -14,7 +14,7 @@
 </ul>
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00000.png)
 <h2>
-	Restore or Write IMG or ISO files to Memory Card or Disk</h2>
+	Restore or write IMG or ISO files to memory card or disk</h2>
 <ul>
 	<li>
 		Start dd Utility from your Applications Folder.</li>
@@ -62,7 +62,7 @@
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00005.png)
 <hr />
 <h2>
-	Backup Memory Card or Disk to IMG file</h2>
+	Backup memory card or disk to IMG file</h2>
 <ul>
 	<li>
 		Start dd Utility from your Applications Folder.</li>
