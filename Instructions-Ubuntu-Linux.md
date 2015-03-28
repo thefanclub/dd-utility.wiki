@@ -14,9 +14,6 @@
 		Select<strong> dd Utility</strong> from your Dash or Applications menu to start.</li>
 </ul>
 <hr/>
-![](https://github.com/thefanclub/dd-utility/blob/master/images/ubuntu/ddUtility-0014.png)
-
-
 <h2>
 	Restore or write IMG and ISO files to memory card or disk
 </h2>
@@ -29,7 +26,7 @@
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/ubuntu/ddUtility-0001.png)
 <ul>
 	<li>
-		Select the IMG file you would like to restore/write to your memory card or disk. Supported file formats include .img, .iso, .zip, .gz and .xz</li>
+		Select the IMG or ISO file you would like to restore/write to your memory card or disk. Supported file formats include .img, .iso, .zip, .gz and .xz</li>
 </ul>
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/ubuntu/ddUtility-0002.png)
 <ul>
