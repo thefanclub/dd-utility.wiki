@@ -2,20 +2,15 @@
 <p>I also wanted a program that could write compressed IMG files directly to the memory card without the need to decompress the image files first. <strong>dd</strong> the command line utility has been my default choice for years, but lacked a GUI that fit my requirements and so I decided to write my own - that is how dd Utility came to be.</p>
 <h2>
 	Features</h2>
-<ul>
-	<li>
-		Write IMG files to memory cards and hard drives.</li>
-	<li>
-		Backup and Restore IMG files to memory cards and hard drives.</li>
-	<li>
-		Install and Restore compressed disk image files on the fly. Supported file formats: IMG, Zip, GZip and XZ.</li>
-	<li>
-		Backup and compress disk image files on the fly to significantly reduce the file size of backups.</li>
-<li>Drag and Drop Backup and Restore. (OS X only)</li>
-	<li>
-		Ideal for flashing IMG files to SD Cards for use with Raspberry Pi, Arduino, &nbsp;BeagleBoard and other ARM boards.</li>
-
-</ul>
+ 
+- Write disk image files to memory cards and removable storage.
+- Create bootable Linux installations on USB drive from ISO files.
+- Backup and Restore IMG files to memory card and disk.
+- Install and Restore compressed disk image files on the fly. Supported file formats: IMG, ISO, Zip, GZip and XZ.
+- Backup and compress disk image files on the fly to significantly reduce the file size of backups.
+- Drag and Drop Backup and Restore. 
+- Ideal for flashing IMG files to SD Cards for use with Raspberry Pi, Arduino,  BeagleBoard and other ARM boards.
+ 
 <h2>Requirements</h2>
 - Linux and Mac OS X supported.
 
