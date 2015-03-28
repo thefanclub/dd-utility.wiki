@@ -8,14 +8,11 @@
 	<li>
 		Download the <strong>dd&nbsp;Utility</strong> DEB file.</li>
 	<li>
-		Double click on the DEB file to open and install with the Ubuntu Software Center, or from the command line on other Debian based distros with: <br/><code>sudo dpkg -i ddutility.deb</code>
-</li>
+		Double click on the DEB file to open and install with the Ubuntu Software Center, or from the command line on other Debian based distros with: <br/><code>sudo dpkg -i ddutility.deb</code></li>
 	<li>
 		Select<strong> dd Utility</strong> from your Dash or Applications menu to start.</li>
 </ul>
-
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/ubuntu/ddUtility-0014.png)
-
 
 <hr/>
 <h2>
