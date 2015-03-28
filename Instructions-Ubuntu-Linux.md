@@ -13,6 +13,8 @@
 	<li>
 		Select<strong> dd Utility</strong> from your Dash or Applications menu to start.</li>
 </ul>
+<hr/>
+
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/ubuntu/ddUtility-0014.png)
 <hr/>
 <h2>
