@@ -4,8 +4,6 @@
 
 <h2>
 	Installation</h2>
-![](https://github.com/thefanclub/dd-utility/blob/master/images/ubuntu/ddUtility-0014.png)
-
 <ul>
 	<li>
 		Download the <strong>dd&nbsp;Utility</strong> DEB file.</li>
