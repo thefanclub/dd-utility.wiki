@@ -13,15 +13,12 @@
 	<li>
 		Select<strong> dd Utility</strong> from your Dash or Applications menu to start.</li>
 </ul>
-
-<p></p>
-![](https://github.com/thefanclub/dd-utility/blob/master/images/ubuntu/ddUtility-0014.png)
-
-
 <hr/>
 <h2>
 	Restore or write IMG and ISO files to memory card or disk
 </h2>
+![](https://github.com/thefanclub/dd-utility/blob/master/images/ubuntu/ddUtility-0014.png)
+
 <ul>
 	<li>
 		Select<strong> dd Utility</strong> from your Dash or Applications menu to start.</li>
