@@ -20,7 +20,10 @@
 <ul>
 	<li>
 		Select<strong> dd Utility</strong> from your Dash or Applications menu to start.</li>
-	<li>
+<li>NOTE : You can also Drag and Drop a image file on the dd Utility app icon to restore.</li>
+<li>You will be asked to enter your password to start the process. Administrator rights is needed to write the image file to the memory card.	</li>
+
+<li>
 		Select <strong>Restore</strong></li>
 </ul>
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/ubuntu/ddUtility-0001.png)
