@@ -29,5 +29,5 @@
 - For 
 [Ubuntu / Linux](https://github.com/thefanclub/dd-utility/wiki/Instructions-Ubuntu-Linux)
 - For 
-[Mac OS X](https://github.com/thefanclub/dd-utility/wiki/Instructions-Mac-OSX)
+[Mac OS X](https://github.com/thefanclub/dd-utility/wiki/Instructions-Mac-OS-X)
 
