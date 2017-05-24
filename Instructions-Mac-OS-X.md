@@ -1,125 +1,90 @@
-<h2>Download</h2>
-- 
-[Mac OS X - DMG Installer](https://github.com/thefanclub/dd-utility/tree/master/DMG) 
+## Download
 
-<h2>
-	Installation</h2>
-<ul>
-	<li>
-		Download the <strong>dd&nbsp;Utility</strong> DMG file.</li>
-	<li>
-		Double click on the DMG file to open and drag the&nbsp;<strong>dd Utility</strong> icon to the Applications folder as shown below. &nbsp;</li>
-	<li>
-		Select<strong> dd Utility</strong> from your Applications folder to start.</li>
-</ul>
+- [Mac OS X - DMG Installer](https://github.com/thefanclub/dd-utility/tree/master/DMG) 
+
+## Installation
+
+- Download the **dd Utility** DMG file.
+- Double click on the DMG file to open and drag the **dd Utility** icon to the Applications folder as shown below.
+- Select **dd Utility** from your Applications folder to start.
+
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00000.png)
-<h2>
-	Restore or write IMG or ISO files to memory card or disk</h2>
-<ul>
-	<li>
-		Start dd Utility from your Applications Folder.</li>
-<li>NOTE : You can also Drag and Drop a image file on the dd Utility app icon to restore.</li> 
-	<li>
-		You will be asked to enter your password to start the process. Administrator rights is needed to write the image file to the memory card.</li>
-	<li>
-		dd Utility uses OS X Keychain authentication.&nbsp;</li>
-</ul>
+
+## Restore or write IMG or ISO files to memory card or disk
+
+- Start dd Utility from your Applications Folder.
+- NOTE : You can also Drag and Drop a image file on the dd Utility app icon to restore.
+- You will be asked to enter your password to start the process. Administrator rights is needed to write the image file to the memory card.
+- dd Utility uses OS X Keychain authentication.
+
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00004.png)
-<ul>
-	<li>
-		Select <strong>Restore</strong></li>
-</ul>
+
+- Select **Restore**
+
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00001.png)
-<ul>
-	<li>
-		Select the IMG file you would like to restore/write to your memory card or disk. Supported file formats include .img, .iso, .zip, .gz and .xz</li>
-</ul>
+
+- Select the IMG file you would like to restore/write to your memory card or disk. Supported file formats include .img, .iso, .zip, .gz and .xz
+
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00002.png)
-<ul>
-	<li>
-		Select your memory card from the next screen. No need to format the card.</li>
-</ul>
-![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00007.png)
-<ul>
-	<li>
-		Confirm the settings and click Start to begin the process of writing the image file to the memory card.</li>
-	<li>
-		<strong>NOTE</strong>: All data on the memory card will be overwritten and replaced by the image file data.</li>
-</ul>
-![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00003.png)
-<ul>
-	<li>
-		Once the process has started, it can take minutes to hours depending on the size of the image files, the speed of the memory card and compression used.</li>
-	<li>
-		Be patient and wait for the process to complete.&nbsp;</li>
-</ul>
-<p>&nbsp;</p>
-![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00008.png)
-<ul>
-	<li>
-		If all went well you should see:</li>
-</ul>
-![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00005.png)
-<hr />
-<h2>
-	Backup memory card or disk to IMG file</h2>
-<ul>
-	<li>
-		Start dd Utility from your Applications Folder.</li>
-<li>NOTE : You can also Drag and Drop a Disk Volume on the dd Utility app icon to backup.</li> 
 
-	<li>
-		You will be asked to enter your password to start the process. Administrator rights is needed to read the image file from the memory card.</li>
-	<li>
-		dd Utility uses OS X Keychain authentication.&nbsp;</li>
-</ul>
+- Select your memory card from the next screen. No need to format the card.
+
+![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00007.png)
+
+- Confirm the settings and click Start to begin the process of writing the image file to the memory card.
+- **NOTE**: All data on the memory card will be overwritten and replaced by the image file data.
+
+![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00003.png)
+
+- Once the process has started, it can take minutes to hours depending on the size of the image files, the speed of the memory card and compression used.
+- Be patient and wait for the process to complete.
+
+![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00008.png)
+
+- If all went well you should see:
+
+![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00005.png)
+
+***
+
+## Backup memory card or disk to IMG file
+
+- Start dd Utility from your Applications Folder.
+- NOTE : You can also Drag and Drop a Disk Volume on the dd Utility app icon to backup.
+- You will be asked to enter your password to start the process. Administrator rights is needed to read the image file from the memory card.
+- dd Utility uses OS X Keychain authentication.
+
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00004.png)
-<ul>
-	<li>
-		Select <strong>Backup</strong></li>
-</ul>
+
+- Select **Backup**
+
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00001.png)
 
-<ul>
-	<li>
-		Select your memory card from the next screen. No need to format the card.</li>
-</ul>
+- Select your memory card from the next screen. No need to format the card.
 
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00017.png)
 
-<ul>
+- Enter the filename of you backup. You do not need to specify a path or extention for the file.
 
-	<li>
-		Enter the filename of you backup. You do not need to specify a path or extention for the file.</li>
-</ul>
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00010.png)
-<ul>
-	<li>
-		Next select the Backup folder location.</li>
-</ul>
+
+- Next select the Backup folder location.
+
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00009.png)
-<ul>
-	<li>
-		You then have the option to select to compress the backup on the fly. This option will take a bit longer to complete, but the file size will be greatly reduced.</li>
-</ul>
+
+- You then have the option to select to compress the backup on the fly. This option will take a bit longer to complete, but the file size will be greatly reduced.
+
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00011.png)
-<ul>
-	<li>
-		Next confirm the backup settings and click Start.</li>
-</ul>
+
+- Next confirm the backup settings and click Start.
+
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00012.png)
-<ul>
-	<li>
-		Once the process has started, it can take minutes to hours depending on the size of the image files, the speed of the memory card and compression used.</li>
-	<li>
-		Be patient and wait for the process to complete.&nbsp;</li>
-</ul>
-<p>&nbsp;</p>
+
+- Once the process has started, it can take minutes to hours depending on the size of the image files, the speed of the memory card and compression used.
+- Be patient and wait for the process to complete.
+
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00018.png)
-<p class="rtecenter">&nbsp;</p>
-<ul>
-	<li>
-		If all went well you should see:</li>
-</ul>
-<p>	&nbsp;</p>
+
+- If all went well you should see:
+
 ![](https://github.com/thefanclub/dd-utility/blob/master/images/osx/ddUtility-00013.png)
