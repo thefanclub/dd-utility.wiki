@@ -5,7 +5,7 @@
 ## Installation
 
 - Download the **dd Utility** DEB file.
-- Double click on the DEB file to open and install with the Ubuntu Software Center, or from the command line on other Debian based distros with: `sudo dpkg -i ddutility.deb`
+- Double click on the DEB file to open and install with the Ubuntu Software Center, or from the command line on other Debian based distros with: `sudo dpkg -i ddutility_1.*_all.deb`
 - Select **dd Utility** from your Dash or Applications menu to start.
 
 ***
@@ -48,7 +48,7 @@
 
 ## Backup Memory Card to IMG file
 
-- Select **dd Utility** from your Dash or Applications menu to start.
+- Select **dd Utility** from your Applications menu to start.
 - NOTE: You can also Drag and Drop a Disk Volume on the dd Utility app icon to backup.
 - You will be asked to enter your password to start the process. Administrator rights is needed to read the image file from the memory card.
 - Select **Backup**
