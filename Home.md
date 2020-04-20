@@ -18,7 +18,7 @@ I also wanted a program that could write compressed IMG files directly to the me
 
 ## Technical
 
-- Written in Bash and a bit of Applescript for dialogs for the Mac OS X version.
+- Written in Bash and a bit of Applescript for dialogs for the macOS version.
 - macOS version packaged with [Platypus](http://sveinbjorn.org/platypus) 
 - Debian/Ubuntu version packaged with [Debreate](http://debreate.sourceforge.net)
 - Source Code [Ubuntu / Linux](https://github.com/thefanclub/dd-utility/blob/master/source) and [macOS X](https://github.com/thefanclub/dd-utility/blob/master/source)
