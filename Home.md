@@ -1,4 +1,4 @@
-**There are several tools available to copy and install IMG and ISO files to SD Memory Cards, but I was looking for something that could easily backup and restore disk image files for my Raspberry Pi, as well as create bootable Linux installation USB drives from ISO's with OS X as well as Ubuntu.**
+**There are several tools available to copy and install IMG and ISO files to SD Memory Cards, but I was looking for something that could easily backup and restore disk image files for my Raspberry Pi, as well as create bootable Linux installation USB drives from ISO's with macOS as well as Ubuntu.**
 
 I also wanted a program that could write compressed IMG files directly to the memory card without the need to decompress the image files first. **dd** the command line utility has been my default choice for years, but lacked a GUI that fit my requirements and so I decided to write my own - that is how dd Utility came to be.
 
@@ -14,16 +14,16 @@ I also wanted a program that could write compressed IMG files directly to the me
  
 ## Requirements
 
-- Linux and Mac OS X supported.
+- Linux and macOS supported.
 
 ## Technical
 
 - Written in Bash and a bit of Applescript for dialogs for the Mac OS X version.
-- OS X version packaged with [Platypus](http://sveinbjorn.org/platypus) 
+- macOS version packaged with [Platypus](http://sveinbjorn.org/platypus) 
 - Debian/Ubuntu version packaged with [Debreate](http://debreate.sourceforge.net)
 - Source Code [Ubuntu / Linux](https://github.com/thefanclub/dd-utility/blob/master/source/ddutility.sh) and [Mac OS X](https://github.com/thefanclub/dd-utility/blob/master/source/ddutility-mac.sh)
 
 ## Instructions
 
 - For [Ubuntu / Linux](https://github.com/thefanclub/dd-utility/wiki/Instructions-Ubuntu-Linux)
-- For [Mac OS X](https://github.com/thefanclub/dd-utility/wiki/Instructions-Mac-OS-X)
+- For [macOS](https://github.com/thefanclub/dd-utility/wiki/Instructions-Mac-OS-X)
