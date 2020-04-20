@@ -1,1 +1,1 @@
-The Fan Club © 2015. All Rights Reserved.
+The Fan Club © 2020. All Rights Reserved.
