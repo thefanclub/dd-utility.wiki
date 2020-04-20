@@ -1,6 +1,6 @@
 ## Download
 
-- [Mac OS X - DMG Installer](https://github.com/thefanclub/dd-utility/tree/master/DMG) 
+- [macOS - DMG Installer](https://github.com/thefanclub/dd-utility/tree/master/DMG) 
 
 ## Installation
 
