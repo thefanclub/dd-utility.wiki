@@ -26,4 +26,4 @@ I also wanted a program that could write compressed IMG files directly to the me
 ## Instructions
 
 - For [Ubuntu / Linux](https://github.com/thefanclub/dd-utility/wiki/Instructions-Ubuntu-Linux)
-- For [macOS](https://github.com/thefanclub/dd-utility/wiki/Instructions-Mac-OS-X)
+- For [macOS](https://github.com/thefanclub/dd-utility/wiki/Instructions-macOS)
